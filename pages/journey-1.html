@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>保罗的第一次行程 — 使徒行传</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <header class="navbar">
+    <div class="site-title"><a href="../index.html">使徒行传</a></div>
+    <nav>
+      <a href="journey-1.html">第一次行程</a>
+      <a href="journey-2.html">第二次行程</a>
+      <a href="journey-3.html">第三次行程</a>
+      <a href="journey-4.html">罗马之行</a>
+    </nav>
+  </header>
+
+  <main class="journey-page">
+    <h1>保罗的第一次行程</h1>
+    <p class="subtitle">使徒行传 13-14 章</p>
+
+    <!-- Map Viewer -->
+    <div id="map-viewer" class="map-viewer">
+
+      <div class="map-display">
+        <img src="" alt="地图" />
+      </div>
+
+      <div class="step-indicator"></div>
+
+      <div class="progress-bar-container">
+        <div class="progress-bar"></div>
+      </div>
+
+      <div class="map-controls">
+        <button class="btn-prev">后退</button>
+        <button class="btn-next">前进</button>
+      </div>
+
+      <div class="map-caption"></div>
+
+    </div>
+  </main>
+
+  <footer class="footer">使徒行传学习项目</footer>
+
+  <script src="../js/map-viewer.js"></script>
+  <script>
+    /**
+     * Configure maps for Journey 1.
+     *
+     * To add more steps:
+     *   1. Put the new map image in assets/maps/journey-1/
+     *   2. Add an entry to the array below with { src, caption }
+     *   3. The order of entries = the order of navigation
+     */
+    const viewer = new MapViewer({
+      containerSelector: '#map-viewer',
+      maps: [
+        { src: '../assets/maps/journey-1/map.jpg',           caption: '保罗行程总览' },
+        { src: '../assets/maps/journey-1/map_clean.png',     caption: '地区地图' },
+        { src: '../assets/maps/journey-1/map_riverless.png', caption: '地理概览' },
+      ]
+    });
+  </script>
+
+</body>
+</html>
