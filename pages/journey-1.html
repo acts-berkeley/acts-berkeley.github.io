@@ -61,9 +61,30 @@
     const viewer = new MapViewer({
       containerSelector: '#map-viewer',
       maps: [
-        { src: '../assets/maps/journey-1/map.jpg',           caption: '保罗行程总览' },
-        { src: '../assets/maps/journey-1/map_clean.png',     caption: '地区地图' },
-        { src: '../assets/maps/journey-1/map_riverless.png', caption: '地理概览' },
+        {
+          src: '../assets/maps/journey-1/map.jpg',
+          caption: '保罗行程总览',
+          characters: [
+            { id: 'paul', label: '保罗', description: '使徒保罗，原名扫罗，大数人，曾迫害基督徒，后在大马士革路上蒙主呼召，成为外邦人的使徒。', x: 42, y: 45 },
+            { id: 'barnabas', label: '巴拿巴', description: '巴拿巴，原名约瑟，塞浦路斯人，早期教会领袖，保罗宣教旅程的重要同工。', x: 38, y: 50 },
+          ]
+        },
+        {
+          src: '../assets/maps/journey-1/map_clean.png',
+          caption: '地区地图',
+          characters: [
+            { id: 'paul', label: '保罗', description: '使徒保罗，原名扫罗，大数人，曾迫害基督徒，后在大马士革路上蒙主呼召，成为外邦人的使徒。', x: 55, y: 40 },
+            { id: 'barnabas', label: '巴拿巴', description: '巴拿巴，原名约瑟，塞浦路斯人，早期教会领袖，保罗宣教旅程的重要同工。', x: 50, y: 45 },
+          ]
+        },
+        {
+          src: '../assets/maps/journey-1/map_riverless.png',
+          caption: '地理概览',
+          characters: [
+            { id: 'paul', label: '保罗', description: '使徒保罗，原名扫罗，大数人，曾迫害基督徒，后在大马士革路上蒙主呼召，成为外邦人的使徒。', x: 60, y: 35 },
+            { id: 'barnabas', label: '巴拿巴', description: '巴拿巴，原名约瑟，塞浦路斯人，早期教会领袖，保罗宣教旅程的重要同工。', x: 55, y: 40 },
+          ]
+        },
       ]
     });
   </script>

@@ -252,6 +252,74 @@ a {
   min-height: 40px;
 }
 
+/* ===== Character Icons on Map ===== */
+.char-icon {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #6b4226;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  z-index: 10;
+  user-select: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: left 0.5s ease, top 0.5s ease, opacity 0.3s ease, transform 0.15s ease;
+}
+
+.char-icon:hover {
+  transform: translate(-50%, -50%) scale(1.12);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.char-icon.char-fade-out {
+  opacity: 0;
+}
+
+.char-icon.char-fade-in {
+  opacity: 0;
+}
+
+/* ===== Character Popover ===== */
+.char-popover {
+  position: absolute;
+  z-index: 20;
+  background: #fff;
+  border: 1px solid #e0d6ca;
+  border-radius: 10px;
+  padding: 14px 16px;
+  min-width: 160px;
+  max-width: 240px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  transform: translateY(-50%) scale(0.92);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: auto;
+}
+
+.char-popover.char-popover-visible {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+}
+
+.char-popover-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #6b4226;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #e8e0d5;
+  padding-bottom: 6px;
+}
+
+.char-popover-body {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+}
+
 /* ===== Footer ===== */
 .footer {
   text-align: center;
